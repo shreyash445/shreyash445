@@ -180,7 +180,7 @@ to build real-world applications that solve problems and delight users.
 | Institution | Program | Status | Year |
 |---|---|---|---|
 | **Jai Hind College (Churchgate)** | B.Sc. Information Technology | Currently Enrolled (2nd Year) | 2025-2027 |
-| **Jai Hind College (Churchgate)** | Higher Secondary School | Completed | 2024 |
+| **M.D. College (Lower parel)** | Higher Secondary School | Completed | 2024 |
 | **High School** | 10th Grade | Completed | 2023 |
 
 ### **Relevant Coursework:**
@@ -374,11 +374,6 @@ Designed and developed promotional website for college events and tech competiti
 | **Design Focus** | Engaging UI, Eye-catching Graphics, Mobile-Friendly |
 | **Performance** | Optimized Images, Fast Load Times |
 
-**Impact:**
-- 500+ event registrations
-- Mobile traffic: 70%
-- Improved brand awareness
-
 ---
 
 </details>
@@ -392,7 +387,7 @@ Designed and developed promotional website for college events and tech competiti
 | Achievement | Recognition |
 |---|---|
 | **Design Excellence** | Created 20+ high-quality design assets |
-| **Development Projects** | Built 5+ functional web & mobile applications |
+| **Development Projects** | Built 3+ functional web & mobile applications |
 | **Code Quality** | Maintained clean, documented, and reusable code |
 | **Academic Performance** | Excelling in B.Sc. IT coursework |
 | **Team Collaboration** | Successfully collaborated on design & dev projects |
