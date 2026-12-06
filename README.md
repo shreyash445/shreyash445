@@ -84,8 +84,8 @@ to build real-world applications that solve problems and delight users.
 ### **Design Tools**
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
-![Adobe XD](https://img.shields.io/badge/Adobe%20XD-FF61F6?style=flat-square&logo=adobexd&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
+![Davinci Resolve](https://img.shields.io/badge/davinci%20XD-FF61F6?style=flat-square&logo=Davinci&logoColor=white)
+![Affinity](https://img.shields.io/badge/Affinity-31A8FF?style=flat-square&logo=affinityp&logoColor=white)
 
 ### **Developer Tools**
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -113,7 +113,6 @@ to build real-world applications that solve problems and delight users.
 - 🎨 Designed marketing materials, educational banners, and social media graphics using design best practices
 - 💻 Collaborated with tech team to translate design concepts to web implementation
 - 📊 Maintained consistent visual brand guidelines across 150+ digital assets
-- 🎯 Gained hands-on experience with real client briefs, feedback cycles, and revisions
 - 📈 Supported content team in creating engaging educational digital products
 
 **Design & Development Overlap:**
@@ -136,7 +135,6 @@ to build real-world applications that solve problems and delight users.
 - 🚀 Developed responsive web pages and mobile-friendly designs
 - 👥 Collaborated with peers to combine design and development skills
 - 📱 Created interactive prototypes and functional applications
-- 📢 Organized and promoted tech talks, hackathons, and development competitions
 
 **Project Examples:**
 - Designed and developed college event landing pages
@@ -148,9 +146,6 @@ to build real-world applications that solve problems and delight users.
 
 ---
 
-</details>
-
-<details>
 <summary><b>B.Sc. IT - Ongoing Learning</b> | Academic Development <code>2024 – Present</code></summary>
 
 **Course Focus:**
@@ -190,7 +185,6 @@ to build real-world applications that solve problems and delight users.
 - Database Management Systems
 - Mobile Application Development
 - UI/UX Design Principles
-- Software Engineering Fundamentals
 
 ---
 
